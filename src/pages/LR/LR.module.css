@@ -1,0 +1,209 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.tabBar {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  overflow-x: auto;
+  padding-bottom: 0.35rem;
+  border-bottom: 1px solid var(--line-slate-100);
+}
+
+.tabBtn {
+  background: var(--bg-slate-50-2);
+  border: 1px solid var(--line-slate-100);
+  border-radius: 8px;
+  padding: 0.5rem 0.95rem;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--fg-slate-500);
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  transition: all 0.15s ease;
+  white-space: nowrap;
+}
+
+.tabBtn:hover {
+  background: var(--bg-slate-50-3);
+  color: var(--fg-slate-900);
+}
+
+.tabBtnActive {
+  background: var(--bg-sky-700-2);
+  color: #ffffff;
+  border-color: #0f4c81;
+}
+
+.tabBadge {
+  background: rgba(0, 0, 0, 0.08);
+  padding: 0.1rem 0.45rem;
+  border-radius: 10px;
+  font-size: 0.72rem;
+}
+
+.tabBtnActive .tabBadge {
+  background: rgba(255, 255, 255, 0.22);
+  color: #ffffff;
+}
+
+.tableWrap {
+  background: var(--bg-slate-50);
+  border-radius: 10px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
+}
+
+.lrNumberBtn {
+  background: none;
+  border: none;
+  color: var(--fg-sky-700);
+  font-weight: 700;
+  font-size: 0.88rem;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.lrNumberBtn:hover {
+  color: var(--fg-blue-500);
+}
+
+.partyNameText {
+  display: block;
+  font-size: 0.86rem;
+  color: var(--fg-slate-900);
+}
+
+.subText {
+  display: block;
+  font-size: 0.72rem;
+  color: var(--fg-slate-500);
+  margin-top: 0.1rem;
+}
+
+.routeText {
+  font-size: 0.82rem;
+  font-weight: 500;
+  color: var(--fg-slate-700);
+}
+
+.tripIdTag {
+  background: var(--bg-slate-50-3);
+  color: var(--fg-sky-700);
+  padding: 0.15rem 0.45rem;
+  border-radius: 4px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  display: inline-block;
+}
+
+.unassignedBadge {
+  background: var(--bg-yellow-100);
+  color: var(--fg-orange-700);
+  padding: 0.15rem 0.5rem;
+  border-radius: 4px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  display: inline-block;
+}
+
+.balanceDue {
+  font-weight: 700;
+  color: var(--fg-red-500);
+}
+
+.balanceClear {
+  color: var(--fg-green-600);
+  font-weight: 600;
+}
+
+.podReceivedBtn {
+  background: var(--bg-green-100);
+  color: var(--fg-green-700);
+  border: 1px solid var(--line-green-300);
+  border-radius: 6px;
+  padding: 0.25rem 0.55rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+
+.podReceivedBtn:hover {
+  background: var(--bg-green-100-2);
+}
+
+.addPodBtn {
+  background: var(--bg-yellow-50);
+  color: var(--fg-orange-600);
+  border: 1px dashed #f59e0b;
+  border-radius: 6px;
+  padding: 0.25rem 0.55rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+
+.addPodBtn:hover {
+  background: var(--bg-yellow-100);
+  border-color: #d97706;
+}
+
+.actionRow {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.actionBtn {
+  background: var(--bg-slate-50-3);
+  border: 1px solid var(--line-slate-200);
+  color: var(--fg-slate-700-2);
+  border-radius: 6px;
+  padding: 0.35rem 0.5rem;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.15s;
+}
+
+.actionBtn:hover {
+  background: var(--bg-slate-100);
+  color: var(--fg-slate-900);
+}
+
+.waBtn {
+  background: var(--bg-green-100);
+  border-color: var(--line-green-300);
+  color: var(--fg-green-600);
+}
+
+.waBtn:hover {
+  background: #22c55e;
+  color: #ffffff;
+}
+
+button .tabBadge[data-tab="All"] { background: var(--primary-light); color: var(--primary-text); }
+button .tabBadge[data-tab="Pending"] { background: var(--warning-bg); color: var(--warning-text); }
+button .tabBadge[data-tab="In Transit"] { background: var(--info-bg); color: var(--info-text); }
+button .tabBadge[data-tab="At Party Point"] { background: rgba(139,92,246,.18); color: #8b5cf6; }
+button .tabBadge[data-tab="Delivered"] { background: var(--success-bg); color: var(--success-text); }
+button .tabBadge[data-tab="Bill Raised"] { background: rgba(20,184,166,.18); color: #0d9488; }
+button .tabBadge[data-tab="Cancelled"] { background: var(--danger-bg); color: var(--danger-text); }

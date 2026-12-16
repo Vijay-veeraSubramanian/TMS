@@ -1,0 +1,174 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.statsGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem;
+}
+
+@media (max-width: 900px) {
+  .statsGrid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.statCard {
+  padding: 1rem 1.25rem;
+}
+
+.statLabel {
+  font-size: 0.75rem;
+  color: var(--fg-slate-500);
+  font-weight: 600;
+  display: block;
+}
+
+.statVal {
+  margin: 0.25rem 0 0 0;
+  font-size: 1.35rem;
+  font-weight: 800;
+  color: var(--fg-slate-900);
+}
+
+.valGreen {
+  color: var(--fg-green-600) !important;
+}
+
+.valRed {
+  color: var(--fg-red-500) !important;
+}
+
+.tabBar {
+  display: flex;
+  gap: 0.5rem;
+  border-bottom: 1px solid var(--line-slate-100);
+  padding-bottom: 0.35rem;
+}
+
+.tabBtn {
+  background: var(--bg-slate-50-2);
+  border: 1px solid var(--line-slate-100);
+  border-radius: 8px;
+  padding: 0.45rem 1rem;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--fg-slate-500);
+  cursor: pointer;
+  transition: all 0.15s;
+}
+
+.tabBtn:hover {
+  background: var(--bg-slate-50-3);
+}
+
+.tabBtnActive {
+  background: var(--bg-sky-700-2);
+  color: #ffffff;
+  border-color: #0f4c81;
+}
+
+.tableWrap {
+  background: var(--bg-slate-50);
+  border-radius: 10px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
+}
+
+.invNumberBtn {
+  background: none;
+  border: none;
+  color: var(--fg-sky-700);
+  font-weight: 700;
+  font-size: 0.88rem;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.partyName {
+  display: block;
+  font-size: 0.85rem;
+  color: var(--fg-slate-900);
+}
+
+.subText {
+  display: block;
+  font-size: 0.72rem;
+  color: var(--fg-slate-500);
+}
+
+.dueDateText {
+  font-size: 0.8rem;
+  color: var(--fg-slate-500);
+}
+
+.receivedAmt {
+  color: var(--fg-green-600);
+  font-weight: 600;
+}
+
+.balanceDueRed {
+  color: var(--fg-red-500);
+  font-weight: 700;
+}
+
+.balanceDueGreen {
+  color: var(--fg-green-600);
+  font-weight: 600;
+}
+
+.actionGroup {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.printActionBtn {
+  background: var(--bg-slate-50-3);
+  border: 1px solid var(--line-slate-200);
+  color: var(--fg-slate-700-2);
+  border-radius: 6px;
+  padding: 0.35rem 0.5rem;
+  cursor: pointer;
+}
+
+.printActionBtn:hover {
+  background: var(--bg-slate-100);
+}
+
+.payActionBtn {
+  background: var(--bg-green-100);
+  border: 1px solid var(--line-green-300);
+  color: var(--fg-green-700);
+  border-radius: 6px;
+  padding: 0.3rem 0.55rem;
+  font-size: 0.72rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.payActionBtn:hover {
+  background: var(--bg-green-100-2);
+}
+
+.claimActionBtn {
+  background: var(--bg-red-100);
+  border: 1px solid var(--line-red-200);
+  color: var(--fg-red-600);
+  border-radius: 6px;
+  padding: 0.3rem 0.55rem;
+  font-size: 0.72rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.claimActionBtn:hover {
+  background: var(--bg-red-100-2);
+}

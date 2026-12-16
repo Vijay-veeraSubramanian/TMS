@@ -1,0 +1,465 @@
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(15, 23, 42, 0.7);
+  backdrop-filter: blur(4px);
+  z-index: 1100;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem;
+  overflow-y: auto;
+}
+
+.modal {
+  background: var(--bg-slate-50);
+  border-radius: 12px;
+  width: 100%;
+  max-width: 900px;
+  max-height: 94vh;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.25);
+  overflow: hidden;
+}
+
+.topBar {
+  padding: 0.85rem 1.5rem;
+  background: var(--bg-slate-900);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid var(--line-slate-800);
+}
+
+.copyTabs {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.copyBtn {
+  background: var(--bg-slate-800);
+  color: var(--fg-slate-300);
+  border: 1px solid var(--line-slate-700);
+  border-radius: 6px;
+  padding: 0.35rem 0.75rem;
+  font-size: 0.78rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+
+.copyBtn:hover {
+  background: var(--bg-slate-700);
+  color: #ffffff;
+}
+
+.copyBtnActive {
+  background: #2563eb;
+  color: #ffffff;
+  border-color: #3b82f6;
+}
+
+.actionGroup {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.printActionBtn {
+  background: #16a34a;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  padding: 0.45rem 1rem;
+  font-size: 0.82rem;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  cursor: pointer;
+}
+
+.printActionBtn:hover {
+  background: #15803d;
+}
+
+.closeBtn {
+  background: transparent;
+  border: none;
+  color: var(--fg-slate-300);
+  cursor: pointer;
+  padding: 0.35rem;
+  border-radius: 4px;
+  display: inline-flex;
+}
+
+.closeBtn:hover {
+  background: var(--bg-slate-700);
+  color: #ffffff;
+}
+
+.sheetWrap {
+  flex: 1;
+  overflow-y: auto;
+  padding: 1.5rem;
+  background: var(--bg-slate-50-3);
+  display: flex;
+  justify-content: center;
+}
+
+/* Authentic Indian Consignment Note (Bilty) Sheet */
+.biltySheet {
+  background: var(--bg-slate-50);
+  width: 100%;
+  max-width: 800px;
+  border: 2px solid var(--line-slate-900);
+  padding: 1.5rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+  color: var(--fg-slate-900);
+}
+
+.biltyHeader {
+  display: flex;
+  justify-content: space-between;
+  border-bottom: 2px solid var(--line-slate-900);
+  padding-bottom: 0.85rem;
+}
+
+.transporterBranding h2 {
+  margin: 0;
+  font-size: 1.45rem;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+  color: var(--fg-sky-700);
+}
+
+.transporterSub {
+  margin: 0.15rem 0;
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--fg-slate-700);
+}
+
+.transporterAddress,
+.transporterContact {
+  margin: 0.1rem 0;
+  font-size: 0.72rem;
+  color: var(--fg-slate-500);
+}
+
+.biltyMeta {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.3rem;
+}
+
+.copyBadge {
+  background: var(--bg-slate-100-4);
+  color: var(--fg-blue-600);
+  border: 1px solid var(--line-blue-200);
+  border-radius: 4px;
+  padding: 0.2rem 0.55rem;
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.lrNoBox {
+  border: 2px solid #dc2626;
+  border-radius: 4px;
+  padding: 0.25rem 0.65rem;
+  text-align: center;
+  background: var(--bg-slate-50-7);
+}
+
+.lrNoBox span {
+  display: block;
+  font-size: 0.62rem;
+  font-weight: 700;
+  color: var(--fg-red-600-2);
+}
+
+.lrNoBox strong {
+  font-size: 1.15rem;
+  font-weight: 800;
+  color: var(--fg-red-600);
+}
+
+.lrDateRow {
+  font-size: 0.75rem;
+  display: flex;
+  gap: 0.4rem;
+}
+
+.subNotice {
+  background: var(--bg-slate-50-2);
+  border-bottom: 1px solid var(--line-slate-200);
+  padding: 0.4rem 0.6rem;
+  font-size: 0.68rem;
+  font-weight: 600;
+  color: var(--fg-slate-700-2);
+  display: flex;
+  justify-content: space-between;
+}
+
+.partyGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  border-bottom: 2px solid var(--line-slate-900);
+}
+
+.partyCol {
+  padding: 0.75rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.partyCol:first-child {
+  border-right: 1px solid var(--line-slate-200);
+}
+
+.colTitle {
+  font-size: 0.72rem;
+  font-weight: 800;
+  color: var(--fg-blue-700);
+  border-bottom: 1px dashed var(--line-slate-200);
+  padding-bottom: 0.25rem;
+  margin-bottom: 0.45rem;
+}
+
+.partyDetails {
+  font-size: 0.78rem;
+}
+
+.partyName {
+  font-size: 0.88rem;
+  font-weight: 700;
+  margin: 0 0 0.2rem 0;
+  color: var(--fg-slate-900);
+}
+
+.partyAddr {
+  margin: 0 0 0.25rem 0;
+  font-size: 0.75rem;
+  color: var(--fg-slate-700-2);
+  line-height: 1.3;
+}
+
+.partyGst,
+.partyPhone {
+  margin: 0.15rem 0;
+  font-size: 0.75rem;
+}
+
+.partyGst span,
+.partyPhone span {
+  color: var(--fg-slate-500);
+  margin-right: 0.25rem;
+}
+
+.stationBadge {
+  margin-top: 0.6rem;
+  background: var(--bg-slate-50-3);
+  padding: 0.35rem 0.5rem;
+  border-radius: 4px;
+  font-size: 0.72rem;
+  border-left: 3px solid #2563eb;
+}
+
+.stationBadge strong {
+  color: var(--fg-slate-800);
+  margin-left: 0.3rem;
+}
+
+.vehicleStrip {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  padding: 0.5rem 0.75rem;
+  background: var(--bg-slate-50-2);
+  border-bottom: 1px solid var(--line-slate-900);
+  font-size: 0.72rem;
+}
+
+.vehicleStrip span {
+  display: block;
+  font-size: 0.62rem;
+  color: var(--fg-slate-500);
+  font-weight: 700;
+}
+
+.vehicleStrip strong {
+  font-size: 0.8rem;
+  color: var(--fg-slate-900);
+}
+
+.goodsTable {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0;
+  font-size: 0.78rem;
+}
+
+.goodsTable th {
+  background: var(--bg-slate-100);
+  padding: 0.5rem 0.6rem;
+  text-align: left;
+  border-bottom: 1px solid var(--line-slate-900);
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--fg-slate-800);
+}
+
+.goodsTable td {
+  padding: 0.65rem 0.6rem;
+  border-bottom: 1px solid var(--line-slate-100);
+  vertical-align: top;
+}
+
+.itemRemark {
+  font-size: 0.68rem;
+  color: var(--fg-slate-500);
+  margin-top: 0.15rem;
+}
+
+.bottomSection {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  border-top: 2px solid var(--line-slate-900);
+  border-bottom: 1px solid var(--line-slate-900);
+}
+
+.termsBox {
+  padding: 0.75rem;
+  border-right: 1px solid var(--line-slate-200);
+  font-size: 0.65rem;
+  color: var(--fg-slate-700-2);
+}
+
+.termsBox h4 {
+  margin: 0 0 0.35rem 0;
+  font-size: 0.7rem;
+  font-weight: 800;
+  color: var(--fg-slate-900);
+}
+
+.termsBox ol {
+  margin: 0;
+  padding-left: 1rem;
+  line-height: 1.4;
+}
+
+.chargesBox {
+  padding: 0.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  background: var(--bg-slate-50-14);
+}
+
+.chargeRow {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.75rem;
+}
+
+.chargeRow span {
+  color: var(--fg-slate-700-2);
+}
+
+.totalRow {
+  border-top: 1px dashed var(--line-slate-200);
+  padding-top: 0.35rem;
+  margin-top: 0.2rem;
+  font-size: 0.88rem;
+  color: var(--fg-red-600);
+}
+
+.totalRow strong {
+  font-size: 1rem;
+}
+
+.billingTypeChip {
+  margin-top: 0.35rem;
+  font-size: 0.7rem;
+  color: var(--fg-blue-500-2);
+  background: var(--bg-slate-50-4);
+  padding: 0.2rem 0.4rem;
+  border-radius: 4px;
+  text-align: center;
+}
+
+.signatureGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  padding: 1.5rem 0.75rem 0.5rem 0.75rem;
+  gap: 1.5rem;
+  text-align: center;
+}
+
+.signBox {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+}
+
+.signLine {
+  width: 80%;
+  border-top: 1px solid var(--line-slate-700);
+  margin-bottom: 0.35rem;
+}
+
+.signStamp {
+  font-size: 0.65rem;
+  font-weight: 800;
+  color: var(--fg-sky-700);
+  margin-bottom: 0.25rem;
+}
+
+.signBox p {
+  margin: 0;
+  font-size: 0.68rem;
+  font-weight: 600;
+  color: var(--fg-slate-700-2);
+}
+
+/* Print Styles */
+@media print {
+  body * {
+    visibility: hidden;
+  }
+  .overlay,
+  .modal,
+  .sheetWrap,
+  .biltySheet,
+  .biltySheet * {
+    visibility: visible;
+  }
+  .overlay {
+    position: absolute;
+    inset: 0;
+    background: transparent;
+    padding: 0;
+  }
+  .topBar {
+    display: none !important;
+  }
+  .modal {
+    max-width: 100%;
+    box-shadow: none;
+    border-radius: 0;
+  }
+  .sheetWrap {
+    padding: 0;
+    background: transparent;
+  }
+  .biltySheet {
+    border: 2px solid #000;
+    max-width: 100%;
+    box-shadow: none;
+  }
+}

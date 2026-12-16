@@ -1,0 +1,153 @@
+.tabBar {
+  display: flex;
+  gap: var(--spacing-sm);
+  border-bottom: 1px solid var(--border);
+  margin-bottom: var(--spacing-md);
+}
+
+.tabBtn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 4px;
+  margin-bottom: -1px;
+  border: none;
+  border-bottom: 2px solid transparent;
+  background: transparent;
+  font-size: var(--font-size-normal);
+  font-weight: 500;
+  color: var(--text-secondary);
+  transition: var(--transition-fast);
+}
+
+.tabBtn + .tabBtn {
+  margin-left: var(--spacing-md);
+}
+
+.tabBtn:hover {
+  color: var(--text-primary);
+}
+
+.tabBtnActive {
+  color: var(--primary-text);
+  border-bottom-color: var(--primary-color);
+}
+
+.tabCount {
+  padding: 1px 8px;
+  border-radius: 999px;
+  background-color: var(--background);
+  color: var(--text-secondary);
+  font-size: var(--font-size-small);
+  font-weight: 600;
+}
+
+.tabBtnActive .tabCount {
+  background-color: var(--primary-light);
+  color: var(--primary-text);
+}
+
+.viewBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 6px 10px;
+  border-radius: var(--border-radius-sm);
+  border: 1px solid var(--border);
+  background-color: var(--surface);
+  color: var(--text-secondary);
+  font-size: var(--font-size-small);
+  font-weight: 500;
+  transition: var(--transition-fast);
+}
+
+.viewBtn:hover {
+  border-color: var(--primary-color);
+  color: var(--primary-text);
+}
+
+.tableWrap {
+  margin-top: var(--spacing-md);
+}
+
+
+.kpiStrip {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.9rem;
+  margin-bottom: 1.1rem;
+}
+
+.kpiCard {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 0.85rem 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.kpiCard span {
+  font-size: 0.72rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  color: var(--text-secondary);
+}
+
+.kpiCard strong {
+  font-size: 1.25rem;
+  color: var(--text-primary);
+}
+
+.costText {
+  color: var(--fg-orange-600) !important;
+}
+
+.profitPos {
+  color: var(--success-text) !important;
+  font-weight: 700;
+}
+
+.profitNeg {
+  color: var(--danger-text) !important;
+  font-weight: 700;
+}
+
+.tripIdLink {
+  background: none;
+  border: none;
+  padding: 0;
+  color: var(--primary-text);
+  font-weight: 700;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.actionRow {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.pdfMiniBtn {
+  padding: 6px 8px;
+  border-radius: var(--border-radius-sm);
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text-secondary);
+  display: inline-flex;
+  align-items: center;
+  cursor: pointer;
+}
+
+.pdfMiniBtn:hover {
+  border-color: var(--primary-color);
+  color: var(--primary-text);
+}
+
+@media (max-width: 900px) {
+  .kpiStrip {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

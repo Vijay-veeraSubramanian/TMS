@@ -1,0 +1,255 @@
+.headerActions {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+}
+
+/* ================= Stat cards ================= */
+.statsGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--spacing-md);
+  margin-bottom: var(--spacing-lg);
+}
+
+.statCard {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--border-radius-lg);
+  box-shadow: var(--shadow-sm);
+  padding: var(--spacing-md);
+}
+
+.statIcon {
+  width: 34px;
+  height: 34px;
+  border-radius: var(--border-radius-sm);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.statIconPrimary {
+  background-color: var(--primary-light);
+  color: var(--primary-text);
+}
+
+.statIconSuccess {
+  background-color: var(--success-bg);
+  color: var(--success-text);
+}
+
+.statIconInfo {
+  background-color: var(--info-bg);
+  color: var(--info-text);
+}
+
+.statIconDanger {
+  background-color: var(--danger-bg);
+  color: var(--danger-text);
+}
+
+.statLabel {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--text-light);
+  margin-bottom: 2px;
+}
+
+.statValue {
+  font-size: var(--font-size-xl);
+  font-weight: 700;
+  color: var(--text-primary);
+  line-height: 1.2;
+}
+
+.statHint {
+  font-size: var(--font-size-small);
+  color: var(--text-secondary);
+  margin-top: 2px;
+}
+
+.statHintPositive {
+  font-size: var(--font-size-small);
+  color: var(--success-text);
+  margin-top: 2px;
+}
+
+.statHintNegative {
+  font-size: var(--font-size-small);
+  color: var(--danger-text);
+  margin-top: 2px;
+}
+
+/* ================= Fleet status card ================= */
+.fleetCard {
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--border-radius-lg);
+  box-shadow: var(--shadow-sm);
+  padding: var(--spacing-lg);
+}
+
+.fleetHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--spacing-sm);
+  margin-bottom: var(--spacing-md);
+}
+
+.fleetTitleRow {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+}
+
+.fleetTitleRow h4 {
+  font-size: var(--font-size-large);
+  color: var(--text-primary);
+}
+
+/* ---------- Segmented pill filter ---------- */
+.segmentedTabs {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  background-color: var(--background);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  padding: 4px;
+}
+
+.segmentBtn {
+  padding: 6px 14px;
+  border-radius: 999px;
+  border: none;
+  background: transparent;
+  font-size: var(--font-size-small);
+  font-weight: 500;
+  color: var(--text-secondary);
+  transition: var(--transition-fast);
+  white-space: nowrap;
+}
+
+.segmentBtn:hover {
+  color: var(--text-primary);
+}
+
+.segmentBtnActive {
+  background-color: var(--surface);
+  color: var(--primary-text);
+  box-shadow: var(--shadow-sm);
+  font-weight: 600;
+}
+
+.filterIconBtn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: none;
+  background: transparent;
+  color: var(--text-secondary);
+  margin-left: 4px;
+}
+
+.filterIconBtn:hover {
+  background-color: var(--surface);
+  color: var(--primary-text);
+}
+
+/* ---------- Row "View" action ---------- */
+.viewBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 6px 10px;
+  border-radius: var(--border-radius-sm);
+  border: 1px solid var(--border);
+  background-color: var(--surface);
+  color: var(--text-secondary);
+  font-size: var(--font-size-small);
+  font-weight: 500;
+  transition: var(--transition-fast);
+}
+
+.viewBtn:hover {
+  border-color: var(--primary-color);
+  color: var(--primary-text);
+}
+
+/* ================= Responsive ================= */
+@media (max-width: 992px) {
+  .statsGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 576px) {
+  .statsGrid {
+    grid-template-columns: 1fr;
+  }
+  .fleetHeader {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .segmentedTabs {
+    overflow-x: auto;
+    max-width: 100%;
+  }
+}
+
+
+/* ---------- Row Action Buttons ---------- */
+.actionGroup {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  white-space: nowrap;
+}
+
+.activateBtn,
+.deactivateBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 6px 10px;
+  border-radius: var(--border-radius-sm);
+  font-size: var(--font-size-small);
+  font-weight: 600;
+  cursor: pointer;
+  transition: var(--transition-fast);
+  white-space: nowrap;
+}
+
+.activateBtn {
+  border: 1px solid var(--line-green-300);
+  background-color: var(--bg-slate-50-9);
+  color: var(--fg-green-700);
+}
+
+.activateBtn:hover {
+  background-color: var(--bg-green-100);
+  border-color: #22c55e;
+}
+
+.deactivateBtn {
+  border: 1px solid var(--line-red-100);
+  background-color: var(--bg-slate-50-7);
+  color: var(--fg-red-600);
+}
+
+.deactivateBtn:hover {
+  background-color: var(--bg-red-100);
+  border-color: #ef4444;
+}

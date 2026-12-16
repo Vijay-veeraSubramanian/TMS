@@ -1,0 +1,269 @@
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(15, 23, 42, 0.65);
+  z-index: 1200;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 1.5rem;
+  overflow-y: auto;
+}
+
+.modal {
+  background: var(--bg-slate-50-3);
+  width: 100%;
+  max-width: 940px;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 24px 48px rgba(0, 0, 0, 0.25);
+}
+
+.topBar {
+  background: var(--bg-slate-900);
+  color: #fff;
+  padding: 0.85rem 1.25rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.topLeft strong {
+  display: block;
+  font-size: 0.95rem;
+}
+
+.topLeft span {
+  font-size: 0.76rem;
+  color: var(--fg-slate-300);
+}
+
+.topActions {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.printBtn {
+  background: #0284c7;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 0.5rem 0.95rem;
+  font-size: 0.82rem;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  cursor: pointer;
+}
+
+.closeBtn {
+  background: rgba(255, 255, 255, 0.1);
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  width: 34px;
+  height: 34px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.sheetWrap {
+  padding: 1.25rem;
+}
+
+.sheet {
+  background: var(--bg-slate-50);
+  border: 1px solid var(--line-slate-200);
+  padding: 1.65rem;
+  color: var(--fg-slate-900);
+}
+
+.sheetHeader {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  border-bottom: 2px solid #0f4c81;
+  padding-bottom: 1rem;
+  margin-bottom: 1rem;
+}
+
+.sheetHeader h2 {
+  margin: 0 0 4px;
+  color: var(--fg-sky-700);
+  font-size: 1.35rem;
+}
+
+.sheetHeader p {
+  margin: 2px 0;
+  font-size: 0.78rem;
+  color: var(--fg-slate-700-2);
+}
+
+.metaBox {
+  min-width: 220px;
+  background: var(--bg-slate-50-2);
+  border: 1px solid var(--line-slate-200);
+  padding: 0.65rem 0.85rem;
+  font-size: 0.78rem;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.metaBox > div:not(.docTag) {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.docTag {
+  background: var(--bg-sky-700-2);
+  color: #fff;
+  text-align: center;
+  font-weight: 700;
+  font-size: 0.72rem;
+  padding: 3px 6px;
+  margin-bottom: 4px;
+}
+
+.infoGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.infoCard {
+  border: 1px solid var(--line-slate-200);
+  padding: 0.75rem;
+  font-size: 0.8rem;
+}
+
+.infoCard h4 {
+  margin: 0 0 0.5rem;
+  font-size: 0.72rem;
+  color: var(--fg-sky-700);
+  letter-spacing: 0.04em;
+  border-bottom: 1px solid var(--line-slate-100);
+  padding-bottom: 0.3rem;
+}
+
+.infoRow {
+  display: flex;
+  justify-content: space-between;
+  padding: 2px 0;
+  gap: 0.5rem;
+}
+
+.infoRow span {
+  color: var(--fg-slate-500);
+}
+
+.sectionTitle {
+  font-size: 0.74rem;
+  font-weight: 700;
+  color: var(--fg-sky-700);
+  letter-spacing: 0.04em;
+  margin: 0.85rem 0 0.45rem;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.78rem;
+}
+
+.table th,
+.table td {
+  border: 1px solid var(--line-slate-200);
+  padding: 0.45rem 0.55rem;
+  text-align: left;
+}
+
+.table th {
+  background: var(--bg-slate-50-3);
+  font-size: 0.72rem;
+  text-transform: uppercase;
+}
+
+.financeGrid {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 1rem;
+  margin-top: 0.5rem;
+}
+
+.financeBox {
+  display: flex;
+  flex-direction: column;
+}
+
+.pnlBox {
+  border: 1px solid var(--line-slate-200);
+  background: var(--bg-slate-50-2);
+  padding: 0.75rem;
+  font-size: 0.8rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.pnlRow {
+  display: flex;
+  justify-content: space-between;
+}
+
+.pnlTotal {
+  border-top: 1px solid #94a3b8;
+  padding-top: 0.4rem;
+  margin-top: 0.25rem;
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--fg-sky-700);
+}
+
+.notesText {
+  margin: 0.5rem 0 0;
+  font-size: 0.75rem;
+  color: var(--fg-slate-700-2);
+}
+
+.signGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+  margin-top: 2.2rem;
+  text-align: center;
+  font-size: 0.76rem;
+  color: var(--fg-slate-700-2);
+}
+
+.signLine {
+  border-top: 1px solid #475569;
+  margin-bottom: 0.35rem;
+}
+
+@media print {
+  .overlay {
+    position: static;
+    background: #fff;
+    padding: 0;
+  }
+  .topBar {
+    display: none;
+  }
+  .modal {
+    box-shadow: none;
+    max-width: 100%;
+  }
+  .sheetWrap {
+    padding: 0;
+  }
+}

@@ -1,0 +1,80 @@
+/* ==========================================================================
+   Global Design Tokens
+   Transport Management System (TMS) — Enterprise ERP Theme
+   Inspired by: SAP Fiori, Zoho Books, Oracle ERP, MS Fluent, Linear, Notion
+   ========================================================================== */
+
+:root {
+  /* ---------- Primary Colors ---------- */
+  --primary-color: #0f4c81;
+  --primary-dark: #0a3a63;
+  --primary-light: #e7f0f8;
+
+  /* ---------- Secondary / Accent Colors ---------- */
+  --secondary-color: #1d9bf0;
+  --accent-color: #1d9bf0;
+
+  /* ---------- Background ---------- */
+  --background: #f5f7fa;
+  --surface: #ffffff;
+  --sidebar-bg: #111827;
+  --sidebar-bg-hover: #1f2937;
+  --header-bg: #ffffff;
+
+  /* ---------- Text ---------- */
+  --text-primary: #1f2937;
+  --text-secondary: #6b7280;
+  --text-light: #9ca3af;
+  --text-on-primary: #ffffff;
+  --text-on-sidebar: #d1d5db;
+  --text-on-sidebar-active: #ffffff;
+
+  /* ---------- Status Colors ---------- */
+  --success: #16a34a;
+  --success-bg: #dcfce7;
+  --warning: #f59e0b;
+  --warning-bg: #fef3c7;
+  --danger: #dc2626;
+  --danger-bg: #fee2e2;
+  --info: #1d9bf0;
+  --info-bg: #e0f2fe;
+
+  /* ---------- Border ---------- */
+  --border: #e5e7eb;
+  --border-dark: #d1d5db;
+  --border-radius: 10px;
+  --border-radius-sm: 6px;
+  --border-radius-lg: 14px;
+
+  /* ---------- Shadow ---------- */
+  --shadow-sm: 0 1px 2px rgba(16, 24, 40, 0.06);
+  --shadow-md: 0 4px 10px rgba(16, 24, 40, 0.08);
+  --shadow-lg: 0 10px 24px rgba(16, 24, 40, 0.12);
+
+  /* ---------- Transition ---------- */
+  --transition: all 0.2s ease-in-out;
+  --transition-fast: all 0.12s ease-in-out;
+
+  /* ---------- Font ---------- */
+  --font-family: "Inter", "Segoe UI", -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
+  --font-size-small: 12px;
+  --font-size-normal: 14px;
+  --font-size-large: 18px;
+  --font-size-xl: 24px;
+
+  /* ---------- Spacing ---------- */
+  --spacing-xs: 4px;
+  --spacing-sm: 8px;
+  --spacing-md: 16px;
+  --spacing-lg: 24px;
+  --spacing-xl: 32px;
+
+  /* ---------- Layout ---------- */
+  --header-height: 70px;
+  --sidebar-width: 260px;
+  --sidebar-width-collapsed: 76px;
+  --footer-height: 48px;
+  --z-header: 100;
+  --z-sidebar: 90;
+  --z-modal: 1000;
+}

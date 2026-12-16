@@ -1,0 +1,26 @@
+.footer {
+  height: var(--footer-height);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 var(--spacing-lg);
+  border-top: 1px solid var(--border);
+  background-color: var(--surface);
+  font-size: var(--font-size-small);
+  color: var(--text-light);
+}
+
+.version {
+  color: var(--text-light);
+}
+
+@media (max-width: 768px) {
+  .footer {
+    flex-direction: column;
+    justify-content: center;
+    gap: 2px;
+    padding: var(--spacing-sm);
+    height: auto;
+    text-align: center;
+  }
+}

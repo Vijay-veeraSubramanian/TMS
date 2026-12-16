@@ -1,0 +1,135 @@
+.subtitleRow {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+}
+
+/* ================= Tabs ================= */
+.tabBar {
+  display: flex;
+  gap: var(--spacing-sm);
+  border-bottom: 1px solid var(--border);
+  margin-bottom: var(--spacing-md);
+}
+
+.tabBtn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 4px;
+  margin-bottom: -1px;
+  border: none;
+  border-bottom: 2px solid transparent;
+  background: transparent;
+  font-size: var(--font-size-normal);
+  font-weight: 500;
+  color: var(--text-secondary);
+  transition: var(--transition-fast);
+}
+
+.tabBtn + .tabBtn {
+  margin-left: var(--spacing-md);
+}
+
+.tabBtn:hover {
+  color: var(--text-primary);
+}
+
+.tabBtnActive {
+  color: var(--primary-text);
+  border-bottom-color: var(--primary-color);
+}
+
+.tabCount {
+  padding: 1px 8px;
+  border-radius: 999px;
+  background-color: var(--background);
+  color: var(--text-secondary);
+  font-size: var(--font-size-small);
+  font-weight: 600;
+}
+
+.tabBtnActive .tabCount {
+  background-color: var(--primary-light);
+  color: var(--primary-text);
+}
+
+.tableWrap {
+  margin-top: var(--spacing-md);
+}
+
+/* ================= Row actions ================= */
+.mapBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 6px 10px;
+  border-radius: var(--border-radius-sm);
+  border: 1px solid var(--border);
+  background-color: var(--surface);
+  color: var(--secondary-color);
+  font-size: var(--font-size-small);
+  font-weight: 500;
+  transition: var(--transition-fast);
+}
+
+.mapBtn:hover {
+  border-color: var(--secondary-color);
+  background-color: var(--info-bg);
+}
+
+.editBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 6px 10px;
+  border-radius: var(--border-radius-sm);
+  border: 1px solid var(--border);
+  background-color: var(--surface);
+  color: var(--text-secondary);
+  font-size: var(--font-size-small);
+  font-weight: 500;
+  transition: var(--transition-fast);
+  white-space: nowrap;
+}
+
+.editBtn:hover {
+  border-color: var(--primary-color);
+  color: var(--primary-text);
+}
+
+/* ---------- Vendor vehicles cell ---------- */
+.vehiclesCell {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  white-space: nowrap;
+}
+
+.moreVehiclesTag {
+  padding: 1px 7px;
+  border-radius: 999px;
+  background-color: var(--primary-light);
+  color: var(--primary-text);
+  font-size: 11px;
+  font-weight: 600;
+}
+
+
+.actionGroup {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  white-space: nowrap;
+}
+
+/* Pill-style tabs */
+.tabBar { display: inline-flex; flex-wrap: wrap; gap: 4px; padding: 5px; margin-bottom: 16px;
+  background: var(--surface); border: 1px solid var(--border); border-radius: 12px; }
+.tabBar .tabBtn { border: 0; border-radius: 8px; padding: 9px 16px; margin: 0; }
+.tabBar .tabBtnActive, .tabBar .tabBtnActive:hover { background: var(--primary-color); color: var(--text-on-primary); }
+.tableWrap table tbody tr:hover td { background: var(--primary-light); }
+.summary { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; margin-bottom: 16px; }
+.nameCell { display: inline-flex; align-items: center; gap: 10px; font-weight: 600; }
+.avatar { display: inline-grid; place-items: center; width: 32px; height: 32px; border-radius: 50%;
+  background: var(--primary-light); color: var(--primary-text); }

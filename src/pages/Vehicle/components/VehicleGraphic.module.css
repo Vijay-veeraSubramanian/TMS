@@ -1,0 +1,416 @@
+.wrapper {
+  background: linear-gradient(135deg, var(--bg-slate-50-12) 0%, var(--bg-slate-50-13) 100%);
+  border: 1px solid var(--border);
+  border-radius: var(--border-radius);
+  padding: 12px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.topStrip {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.statusChip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+
+.pulseDot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background-color: currentColor;
+}
+
+.pulseLive {
+  animation: pulseRing 1.6s ease-in-out infinite;
+}
+
+@keyframes pulseRing {
+  0% { box-shadow: 0 0 0 0 rgba(29, 155, 240, 0.55); }
+  70% { box-shadow: 0 0 0 6px rgba(29, 155, 240, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(29, 155, 240, 0); }
+}
+
+.speedPill {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  padding: 3px 9px;
+  border-radius: 999px;
+}
+
+.svgStage {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.truckSvg {
+  width: 100%;
+  max-width: 560px;
+  height: auto;
+  display: block;
+  overflow: visible;
+}
+
+/* ---------- Interactive parts ---------- */
+.part {
+  cursor: pointer;
+  transition: opacity 0.25s ease;
+}
+
+.dim { opacity: 0.28; }
+.dimSoft { opacity: 0.6; }
+
+.spot {
+  filter: drop-shadow(0 0 4px rgba(29, 155, 240, 0.9));
+}
+
+.wheelGroup {
+  cursor: pointer;
+  transition: opacity 0.25s ease;
+  outline: none;
+}
+
+.wheelGroup:focus-visible circle:nth-child(2) {
+  stroke: #1d9bf0;
+  stroke-width: 3.5;
+}
+
+.fillAnim {
+  transition: width 0.4s ease;
+}
+
+.tip {
+  animation: fadeIn 0.15s ease-out;
+}
+
+.blast {
+  animation: blastPop 1s ease-out forwards;
+}
+
+@keyframes blastPop {
+  0% { opacity: 0; transform: translateX(-6px); }
+  15% { opacity: 1; transform: translateX(0); }
+  100% { opacity: 0; transform: translateX(8px); }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+/* ---------- 1) In Transit ---------- */
+.bodyBob {
+  animation: bob 0.6s ease-in-out infinite alternate;
+}
+
+@keyframes bob {
+  from { transform: translateY(0); }
+  to { transform: translateY(-1px); }
+}
+
+.spin {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: spinWheel 0.5s linear infinite;
+}
+
+@keyframes spinWheel {
+  to { transform: rotate(360deg); }
+}
+
+.roadDash {
+  animation: dashMove 0.45s linear infinite;
+}
+
+@keyframes dashMove {
+  to { stroke-dashoffset: 32; }
+}
+
+.speedLines {
+  animation: streak 0.7s linear infinite;
+}
+
+@keyframes streak {
+  0% { transform: translateX(6px); opacity: 0; }
+  30% { opacity: 0.9; }
+  100% { transform: translateX(-26px); opacity: 0; }
+}
+
+/* Headlight flash */
+.flash {
+  animation: flashLight 0.9s steps(1) infinite;
+}
+
+@keyframes flashLight {
+  0% { opacity: 1; }
+  50% { opacity: 0.12; }
+}
+
+/* ---------- 3) Maintenance: cab tilt + hazards ---------- */
+.cab {
+  transform-origin: 425px 129px;
+  transition: transform 0.9s ease;
+}
+
+.cabTilted {
+  transform: rotate(14deg);
+}
+
+.hazard {
+  animation: flashLight 0.8s steps(1) infinite;
+}
+
+/* ---------- Driver ---------- */
+.walkOut {
+  animation: walkOut 1.8s linear forwards;
+}
+
+.walkIn {
+  animation: walkIn 2.2s linear forwards;
+}
+
+@keyframes walkOut {
+  from { transform: translateX(-80px); }
+  to { transform: translateX(0); }
+}
+
+@keyframes walkIn {
+  from { transform: translateX(-110px); }
+  to { transform: translateX(0); }
+}
+
+.legA,
+.legB {
+  transform-origin: 0 0;
+}
+
+@keyframes legWalk {
+  0% { transform: rotate(0deg); }
+  25% { transform: rotate(24deg); }
+  50% { transform: rotate(0deg); }
+  75% { transform: rotate(-24deg); }
+  100% { transform: rotate(0deg); }
+}
+
+.walkIn .legA { animation: legWalk 0.44s linear 5; }
+.walkIn .legB { animation: legWalk 0.44s linear 5 -0.22s; }
+.walkOut .legA { animation: legWalk 0.44s linear 4; }
+.walkOut .legB { animation: legWalk 0.44s linear 4 -0.22s; }
+
+/* waiting: foot tap + sway + chai sip */
+.walkOut .tap {
+  animation: legWalk 0.44s linear 4, tapFoot 0.9s ease-in-out 1.8s infinite;
+}
+
+@keyframes tapFoot {
+  0%, 60%, 100% { transform: rotate(0deg); }
+  30% { transform: rotate(10deg); }
+}
+
+.idle {
+  transform-origin: 0 0;
+  animation: sway 2.6s ease-in-out 1.8s infinite alternate;
+}
+
+@keyframes sway {
+  from { transform: rotate(-1deg); }
+  to { transform: rotate(1.2deg); }
+}
+
+.armChai {
+  transform-origin: 0 0;
+  transform: rotate(-55deg);
+  animation: sip 4.5s ease-in-out 2s infinite;
+}
+
+@keyframes sip {
+  0%, 55%, 100% { transform: rotate(-55deg); }
+  65%, 80% { transform: rotate(-112deg); }
+}
+
+.steam {
+  animation: steamUp 1.6s ease-in-out infinite;
+}
+
+@keyframes steamUp {
+  0% { opacity: 0; transform: translateY(2px); }
+  50% { opacity: 0.8; }
+  100% { opacity: 0; transform: translateY(-3px); }
+}
+
+.bubble {
+  opacity: 0;
+  animation: fadeIn 0.3s ease 1.9s forwards;
+}
+
+/* working: wrench pumping + sparks */
+.armWork {
+  transform-origin: 0 0;
+  transform: rotate(-8deg);
+  animation: wrench 0.4s ease-in-out 2.2s infinite alternate;
+}
+
+@keyframes wrench {
+  from { transform: rotate(-100deg); }
+  to { transform: rotate(-64deg); }
+}
+
+.spark {
+  opacity: 0;
+  animation: sparkle 0.5s steps(1) 2.2s infinite;
+}
+
+@keyframes sparkle {
+  0% { opacity: 1; }
+  50% { opacity: 0; }
+}
+
+/* ---------- Controls ---------- */
+.controls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.chips,
+.toggles {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.chip,
+.toggleBtn,
+.hornBtn {
+  border: 1px solid var(--border-dark);
+  background-color: var(--surface);
+  color: var(--text-secondary);
+  font-size: 11px;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: var(--transition-fast);
+}
+
+.chip:hover,
+.toggleBtn:hover {
+  border-color: var(--primary-color);
+  color: var(--primary-text);
+}
+
+.chipActive,
+.chipActive:hover {
+  background-color: var(--primary-color);
+  border-color: var(--primary-color);
+  color: #fff;
+}
+
+.toggleOn {
+  background-color: var(--bg-yellow-100-2);
+  border-color: #eab308;
+  color: var(--fg-orange-700-2);
+}
+
+.hornBtn {
+  background-color: var(--bg-slate-800);
+  border-color: var(--line-slate-800);
+  color: #fff;
+}
+
+.hornBtn:hover {
+  background-color: var(--bg-slate-900);
+}
+
+.hornBtn:active {
+  transform: scale(0.96);
+}
+
+.chip:focus-visible,
+.toggleBtn:focus-visible,
+.hornBtn:focus-visible {
+  outline: 2px solid #1d9bf0;
+  outline-offset: 2px;
+}
+
+/* ---------- Diagnostic strip ---------- */
+.diagStrip {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding-top: 8px;
+  border-top: 1px dashed var(--border-dark);
+  font-size: 12px;
+  color: var(--text-secondary);
+}
+
+.diagItem {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.diagItem strong {
+  color: var(--text-primary);
+}
+
+.diagDot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .bodyBob,
+  .spin,
+  .roadDash,
+  .speedLines,
+  .flash,
+  .hazard,
+  .walkIn,
+  .walkOut,
+  .walkIn .legA,
+  .walkIn .legB,
+  .walkOut .legA,
+  .walkOut .legB,
+  .walkOut .tap,
+  .idle,
+  .armChai,
+  .armWork,
+  .steam,
+  .pulseLive,
+  .blast {
+    animation: none;
+  }
+  .bubble,
+  .spark {
+    animation: none;
+    opacity: 1;
+  }
+  .cab {
+    transition: none;
+  }
+}
